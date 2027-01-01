@@ -1,8 +1,8 @@
 isp-bonding-update 1
 product bond-relay-linux-amd64
-version 0.9.25
-issued 1798813221
-expires 1800022821
-size 3647212
-sha256 e87c6a47f2b4158068197452f182e116822594579ea37fddbbd9d4fc51ccdcdd
-signature MEUCIQC0YeeJA4DQAgJqU9rpOOVZ/EvvNbW2SQVtkycdcNNRrgIgaFOaQ41z1aIaywidsdAt6j7fDGpCZGsY/XK88KWDvvs=
+version 0.9.26
+issued 1798814910
+expires 1800024510
+size 3647228
+sha256 ec858d2cbe6ab70cc8afd9737a63f9d477e2734642e53f01a79358cb662181b1
+signature MEYCIQDHif8jSQ8bFG8W+LZbbQmgXF5KoLvtbSyGeySOoUufNgIhAIVks0EUef8e1dEVj2SXHfZ2QA+AkzkuGXfYtdvCuVVk
