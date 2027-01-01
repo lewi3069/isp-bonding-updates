@@ -1,8 +1,8 @@
 isp-bonding-update 1
 product com.lewi3069.ispbonding.debug
-version 0.9.26
-issued 1798814910
-expires 1800024510
-size 30143206
-sha256 18af133a09933271c491b783a0b776a258ac50b1f91b6fd4b12fc40416ca5439
-signature MEQCIAUW1M+XI3KfrBjqObNV07iOxb9pU8RqcAj3W1xIEpKpAiAqO+UyW/ysYoeSBiDaW48qKQdX9N7SzU2LmyFhkLdSSw==
+version 0.9.27
+issued 1798831153
+expires 1800040753
+size 30199590
+sha256 437569fbb2d0a1fd9c17cead3274bd6e9c76f67b605ecb3144ff9e871800565b
+signature MEUCIAjwFNd17Y6YpNFDJbfAuFqgy7zQetR13fpmX8EJPQ2qAiEAtWJb6N+o2X4vI4eUZWtJ1PHZJs/lYrGhA7MabmEls3M=
